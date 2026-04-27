@@ -1,0 +1,8 @@
+POST https://localhost:7219/api/cidadaos/analisar
+Content-Type: application/json
+
+{
+ "nome": "",
+ "cpf": "11122233344",
+ "dataNascimento": "1985-01-01"
+}
